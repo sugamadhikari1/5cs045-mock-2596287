@@ -1,0 +1,15 @@
+h1{
+	text-align: center;
+	color: orange;
+
+}
+.card{
+	flex: card;
+	border-color: orange;
+	padding: 20px;
+	background-color: white;
+}
+
+*{
+	background-color: lightgray;
+}
